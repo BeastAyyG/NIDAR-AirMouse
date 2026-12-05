@@ -28,3 +28,4 @@ Desktop.ini
 # Local environment overrides
 .env
 .env.*
+!.env.example

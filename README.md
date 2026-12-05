@@ -13,7 +13,7 @@ exploration, or competition readiness.
 From PowerShell at the repository's parent directory:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\work\Run-AirMouseSim.ps1
+powershell -ExecutionPolicy Bypass -File .\Run-AirMouseSim.ps1
 ```
 
 From Linux, after installing the prerequisites:
